@@ -1,0 +1,46 @@
+# V&DG Management LLC — Full Reference
+
+Canonical URL: https://vdgmanagement.com/
+Entity: V&DG Management LLC (Florida, United States)
+Classification: Woman-owned, minority-owned, founder-led small business
+Founder & Principal: Vanna Gonzalez — Healthcare and operations executive focused on accountable AI adoption; former COO and CIO including interim executive roles; Stanford AI in Healthcare Specialization.
+Public Contact: hello@vdgmanagement.com | (941) 233-6672 | https://www.linkedin.com/in/vanna-g-ai-healthcare-strategy
+
+## Core Focus
+V&DG Management LLC develops software-as-a-service (SaaS) and AI solutions that help healthcare and public sector organizations meet the challenges they face. Alongside software development, V&DG advises health systems, public sector agencies, and enterprises on AI strategy, operations, and governance with human oversight built into every workflow, and provides education and training in emotional intelligence, leadership, and AI management and operations.
+
+## Methodology: Assess. Pilot. Operate.
+1. Assess: Identify what AI is already running, who owns it, and whether the next spend can be defended.
+2. Pilot: Tightly scoped pilot owned by a named human owner from day one.
+3. Operate: Owned daily operations with measurable operational outcomes, guardrails, and a written off switch.
+
+## Accountable by Design Principles
+- Every AI workflow has a named human owner.
+- Guardrails and an off switch from day one.
+- Privacy by design: discovery work uses synthetic or de-identified data (do not submit patient information through the website).
+- Measurable operational outcomes.
+
+## Public Offerings
+1. Enterprise AI Cost & Governance Audit (Fixed-fee, 2 weeks)
+   - Deliverables: Measured AI spend baseline, waste findings ranked in dollars, model-routing policy, hard monthly spend caps and governance guardrails, and an executive readout.
+   - Credit: 100% of the fee is credited toward a pilot signed within 30 days of the readout.
+   - Founding Rate: $2,500 fixed fee (first 2 organizations, written case-study consent) — https://buy.stripe.com/14AfZh0VC47A25Hc6a7Vm0J
+   - Standard Rate: $4,500 fixed fee (no case-study consent required) — https://buy.stripe.com/7sY6oHgUAavY5hT0ns7Vm0K
+2. Executive AI Strategy Session (Health systems, public sector, enterprises)
+   - Audience: CIO, CDIO, COO, CFO, CISO and board leaders.
+   - Outcomes: 90-day order of work, the first owner to name, and the first tool that needs an off switch. No further commitment. Contact us for pricing.
+3. AI Operations Audit (Small businesses)
+   - Deliverables: Written review of 1 to 3 workflows with ranked opportunities, quick wins, and a plain-language risk checklist. Contact us for pricing.
+4. SaaS & AI Solutions, Readiness Diagnostics, Governance Assessments, Education & Training, and Fractional Advisory (scoped separately).
+
+## Frequently Asked Questions
+- What do I get from the session? A working session with an executive advisor on what AI is already running, who owns it, and whether the next spend can be defended. You walk out with a 90-day order of work, the first owner to name, and the first tool that needs an off switch. There is no obligation after it.
+- Why a working session? The session is the work itself, and the plan is yours to keep whether or not we work together again. Scope and alignment are confirmed by email before anything is scheduled.
+- How do you protect patient privacy? Privacy is built in from the start. Discovery work uses synthetic or de-identified data, and our approach aligns with recognized AI risk and privacy frameworks. Please do not send patient information through this website.
+- How quickly can we start? As soon as we confirm scope and alignment by email. The Executive AI Strategy Session is a working conversation, so it can usually be scheduled without a technical setup.
+- What happens after the session? You leave with the 90-day plan and run it however you choose. Next steps may include a readiness diagnostic, governance assessment, education and training, SaaS and AI solutions, or ongoing fractional advisory, each scoped separately.
+- I run a small business. Which option is for me? Start with the AI Operations Audit — a written review of 1 to 3 workflows with ranked opportunities, quick wins and a risk checklist.
+- What does V&DG offer? Software-as-a-service (SaaS) and AI solutions for healthcare and public sector organizations, AI strategy and governance advisory with human oversight built into every workflow, and education and training for staff and leaders.
+
+## Disclaimer
+Information on this site is operational and strategic, not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
