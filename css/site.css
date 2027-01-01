@@ -273,3 +273,5 @@ p{margin:0 0 1em}
   .about-media video,.about-video-toggle{display:none}
   .about-still{display:block}
 }
+
+#ai-cost-audit .offer-grid{grid-template-columns:minmax(0,1fr)}

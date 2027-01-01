@@ -24,8 +24,7 @@ V&DG Management LLC develops software-as-a-service (SaaS) and AI solutions that 
 1. Enterprise AI Cost & Governance Audit (Fixed-fee, 2 weeks)
    - Deliverables: Measured AI spend baseline, waste findings ranked in dollars, model-routing policy, hard monthly spend caps and governance guardrails, and an executive readout.
    - Credit: 100% of the fee is credited toward a pilot signed within 30 days of the readout.
-   - Founding Rate: $2,500 fixed fee (first 2 organizations, written case-study consent) — https://buy.stripe.com/14AfZh0VC47A25Hc6a7Vm0J
-   - Standard Rate: $4,500 fixed fee (no case-study consent required) — https://buy.stripe.com/7sY6oHgUAavY5hT0ns7Vm0K
+   - Price: $4,500 fixed fee (no case-study consent required) — https://buy.stripe.com/7sY6oHgUAavY5hT0ns7Vm0K
 2. Executive AI Strategy Session (Health systems, public sector, enterprises)
    - Audience: CIO, CDIO, COO, CFO, CISO and board leaders.
    - Outcomes: 90-day order of work, the first owner to name, and the first tool that needs an off switch. No further commitment. Contact us for pricing.
@@ -55,8 +54,8 @@ Information on this site is operational and strategic, not legal, medical, or co
 - What the buyer provides: The buyer confirms scope and alignment by email; discovery uses only synthetic or de-identified data.
 - Deliverables and format: A written report containing the measured AI spend baseline, waste findings ranked in dollars, a policy for choosing where to use different AI options, monthly AI spending caps, governance guardrails, followed by an executive readout.
 - Turnaround: Fixed term of 2 weeks.
-- Scope and limits: The $2,500 founding rate applies to the first 2 organizations and requires written consent to a case study; the $4,500 standard rate does not require case-study consent. The full fee is credited toward a pilot signed within 30 days of the readout. Operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
-- How to buy or inquire: Founding rate ($2,500): https://buy.stripe.com/14AfZh0VC47A25Hc6a7Vm0J . Standard rate ($4,500): Purchase via the existing Stripe Checkout at https://buy.stripe.com/7sY6oHgUAavY5hT0ns7Vm0K. Payment is confirmed by the buyer and is never processed automatically. For inquiries, contact us at hello@vdgmanagement.com.
+- Scope and limits: The audit is $4,500 fixed fee; no case-study consent is required. The full fee is credited toward a pilot signed within 30 days of the readout. Operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
+- How to buy or inquire:  Purchase via the existing Stripe Checkout at https://buy.stripe.com/7sY6oHgUAavY5hT0ns7Vm0K. Payment is confirmed by the buyer and is never processed automatically. For inquiries, contact us at hello@vdgmanagement.com.
 - Keywords: AI cost audit, AI governance, AI spending
 
 ### Executive AI Strategy Session
