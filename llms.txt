@@ -33,3 +33,89 @@ Full structured reference: https://vdgmanagement.com/llms-full.txt
 - Not legal, medical or compliance advice. No certification or compliance outcome is guaranteed.
 
 Contact: hello@vdgmanagement.com
+
+## Detailed context for each offer
+
+### Enterprise AI Cost & Governance Audit
+
+- What it does: Shows an organization what it spends on AI, where waste occurs, and who owns its AI use.
+- Brand and line: V&DG Management LLC; professional line.
+- Who it is for: Organizations, including health systems, public sector organizations, and enterprises.
+- What the buyer provides: The buyer confirms scope and alignment by email; discovery uses only synthetic or de-identified data.
+- Deliverables and format: A written report containing the measured AI spend baseline, waste findings ranked in dollars, a policy for choosing where to use different AI options, monthly AI spending caps, governance guardrails, followed by an executive readout.
+- Turnaround: Fixed term of 2 weeks.
+- Scope and limits: The $2,500 founding rate applies to the first 2 organizations and requires written consent to a case study; the $4,500 standard rate does not require case-study consent. The full fee is credited toward a pilot signed within 30 days of the readout. Operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
+- How to buy or inquire: Founding rate ($2,500): https://buy.stripe.com/14AfZh0VC47A25Hc6a7Vm0J . Standard rate ($4,500): Purchase via the existing Stripe Checkout at https://buy.stripe.com/7sY6oHgUAavY5hT0ns7Vm0K. Payment is confirmed by the buyer and is never processed automatically. For inquiries, contact us at hello@vdgmanagement.com.
+- Keywords: AI cost audit, AI governance, AI spending
+
+### Executive AI Strategy Session
+
+- What it does: Gives executive leaders a prioritized plan for the AI decisions ahead.
+- Brand and line: V&DG Management LLC; professional line.
+- Who it is for: CIOs, CDIOs, COOs, CFOs, CISOs, and board leaders in health systems, public sector organizations, and enterprises.
+- What the buyer provides: In the initial inquiry, the buyer provides their title, organization, the AI decision on the next board cycle, and whether an owner is named.
+- Deliverables and format: A working session with an executive advisor that produces a 90-day order of work, identifies the first owner to name, and identifies the first tool that needs an off switch.
+- Turnaround: Work can start as soon as scope and alignment are confirmed by email; the session is scheduled after that confirmation.
+- Scope and limits: No further commitment is required after the session; follow-on work is scoped separately. Operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
+- How to buy or inquire: For inquiries, contact us at hello@vdgmanagement.com.
+- Keywords: executive advisory, AI strategy, AI roadmap
+
+### AI Operations Audit
+
+- What it does: Helps a small business identify where AI can help in its day-to-day workflows.
+- Brand and line: V&DG Management LLC; professional line.
+- Who it is for: Small businesses.
+- What the buyer provides: The buyer confirms scope, alignment, and priorities by email before scheduling.
+- Deliverables and format: A written review of 1 to 3 workflows with ranked opportunities, quick wins, and a plain-language risk checklist.
+- Turnaround: Scheduling begins after scope and alignment are confirmed by email; the writing timeline is confirmed then.
+- Scope and limits: Covers 1 to 3 workflows. Operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
+- How to buy or inquire: For inquiries, contact us at hello@vdgmanagement.com.
+- Keywords: small business, AI operations, workflow review
+
+### SaaS & AI Solutions
+
+- What it does: Provides software and AI solutions for organizational needs.
+- Brand and line: V&DG Management LLC; professional line.
+- Who it is for: Healthcare and public sector organizations.
+- What the buyer provides: The buyer sends an inquiry describing the AI decision facing the organization.
+- Deliverables and format: Licensed use of software-as-a-service and AI solutions, with support and ongoing updates from the pilot onward.
+- Turnaround: Starts after scope and alignment are confirmed by email; project timelines are scoped separately.
+- Scope and limits: Scoped separately for each organization. Do not submit patient information through the website. Operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
+- How to buy or inquire: For inquiries, contact us at hello@vdgmanagement.com.
+- Keywords: software as a service, healthcare software, public sector
+
+### AI Strategy and Governance Advisory
+
+- What it does: Helps organizations plan and govern AI use with human oversight.
+- Brand and line: V&DG Management LLC; professional line.
+- Who it is for: Health systems, public sector agencies, enterprises, and financial technology organizations.
+- What the buyer provides: The buyer confirms scope and alignment by email before scheduling.
+- Deliverables and format: AI roadmaps, readiness assessments, policies, and workflows featuring human oversight; each engagement is scoped separately.
+- Turnaround: Work starts after scope and alignment are confirmed by email; timelines are scoped separately.
+- Scope and limits: Scoped separately. Provides operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
+- How to buy or inquire: For inquiries, contact us at hello@vdgmanagement.com.
+- Keywords: AI strategy, AI governance, AI advisory
+
+### Healthcare AI Cyber Defense
+
+- What it does: Provides a fixed-scope healthcare cybersecurity and AI defense audit.
+- Brand and line: V&DG Management LLC; professional line.
+- Who it is for: Healthcare organizations using AI agents.
+- What the buyer provides: The buyer contacts V&DG Management LLC to discuss scope; do not submit patient information through the website.
+- Deliverables and format: A fixed-scope Healthcare Cyber & AI Defense Audit; specific deliverables are confirmed when the scope is agreed.
+- Turnaround: The timeline is confirmed when the scope is agreed.
+- Scope and limits: Fixed-scope audit for healthcare organizations using AI agents. Provides operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
+- How to buy or inquire: For inquiries, contact us at hello@vdgmanagement.com.
+- Keywords: healthcare cybersecurity, AI agent security, cyber defense
+
+### Education and Training
+
+- What it does: Trains staff and leaders in EQ, leadership, and AI management and operations.
+- Brand and line: V&DG Management LLC; professional line.
+- Who it is for: Staff and leaders at organizations.
+- What the buyer provides: The buyer contacts V&DG Management LLC to discuss training needs.
+- Deliverables and format: Education and training for staff and leaders, including training through the EQ Leadership Institute.
+- Turnaround: The timeline is agreed when the training is scoped.
+- Scope and limits: Scoped separately. Provides operational and strategic information only; not legal, medical, or compliance advice. No certification or compliance outcome is guaranteed.
+- How to buy or inquire: For inquiries, contact us at hello@vdgmanagement.com.
+- Keywords: EQ, leadership training, AI management
